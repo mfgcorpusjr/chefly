@@ -8,7 +8,8 @@ export default function Hero() {
   return (
     <section className="py-24 flex flex-col justify-center items-center gap-8 text-center">
       <h2 className="max-w-xl text-4xl md:text-5xl font-black tracking-tight">
-        Become the <span className="italic">Best Cook</span> You Know.
+        Become the <span className="text-primary italic">Best Cook</span> You
+        Know.
       </h2>
 
       <h4 className="max-w-2xl text-lg text-muted-foreground font-thin">
