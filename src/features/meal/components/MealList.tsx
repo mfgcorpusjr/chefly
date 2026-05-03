@@ -23,7 +23,7 @@ export default function MealList() {
   }
 
   return (
-    <ul className="py-8 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+    <ul className="py-8 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8">
       {data?.meals?.map((meal) => (
         <MealListItem key={meal.idMeal} meal={meal} />
       ))}
