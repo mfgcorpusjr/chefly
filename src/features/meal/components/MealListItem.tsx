@@ -19,8 +19,8 @@ export default function MealListItem({ meal }: Props) {
             className="w-full object-cover brightness-75 group-hover:brightness-100 group-hover:scale-105 transition-all duration-300"
           />
 
-          <div className="absolute left-4 bottom-4">
-            <h4 className="text-white font-semibold bottom-0">
+          <div className="w-full absolute bottom-4">
+            <h4 className="text-white text-center font-semibold bottom-0">
               {meal.strMeal}
             </h4>
           </div>
