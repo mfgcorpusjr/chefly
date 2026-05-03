@@ -1,4 +1,4 @@
-export type MealResponse = {
+export type Meal = {
   idMeal: string;
   strMeal: string;
   strInstructions: string;
