@@ -3,13 +3,13 @@ import { useQuery } from "@tanstack/react-query";
 import api from "@/lib/axios";
 import { type MealResponse } from "@/features/meal/utils/types";
 
-const useMeals = () =>
+const useMeals = (search: string | null) =>
   useQuery<MealResponse[], Error>({
-    queryKey: ["meals"],
+    queryKey: ["meals", { search: search || "a" }],
     queryFn: async () => {
       const { data } = await api.get("/search.php", {
         params: {
-          f: "a",
+          s: search || "a",
         },
       });
       return data;
