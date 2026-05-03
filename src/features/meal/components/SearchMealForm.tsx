@@ -12,7 +12,7 @@ export default function SearchMealForm() {
 
   const handleSubmit = (e: React.SubmitEvent<HTMLFormElement>) => {
     e.preventDefault();
-    setSearchParams(search ? { search: search.trim() } : undefined);
+    setSearchParams(search.trim() ? { search: search.trim() } : undefined);
   };
 
   return (
