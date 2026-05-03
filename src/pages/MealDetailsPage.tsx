@@ -5,6 +5,7 @@ import { Card, CardHeader, CardContent } from "@/components/ui/card";
 import Spinner from "@/components/Spinner";
 import PlaceholderText from "@/components/PlaceholderText";
 import YoutubeLink from "@/features/meal/components/YoutubeLink";
+import Ingredients from "@/features/meal/components/Ingredients";
 import Instructions from "@/features/meal/components/Instructions";
 
 import useMeal from "@/features/meal/hooks/useMeal";
@@ -49,14 +50,12 @@ export default function MealDetailsPage() {
             <YoutubeLink link={meal.strYoutube} />
           </CardHeader>
 
-          <CardContent className="space-y-4">
+          <CardContent className="space-y-8">
             <h4 className="text-xl font-bold">{meal.strMeal}</h4>
 
-            <div className="space-y-2">
-              <h4 className="italic">Instructions</h4>
+            <Ingredients meal={meal} />
 
-              <Instructions text={meal.strInstructions} />
-            </div>
+            <Instructions text={meal.strInstructions} />
           </CardContent>
         </Card>
       </div>
