@@ -1,11 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "https://tasty.p.rapidapi.com",
-  headers: {
-    "X-RapidAPI-Host": "tasty.p.rapidapi.com",
-    "x-rapidapi-key": import.meta.env.VITE_API_KEY,
-  },
+  baseURL: "https://www.themealdb.com/api/json/v1/1",
 });
 
 export default api;

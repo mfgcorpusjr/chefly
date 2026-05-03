@@ -1,6 +1,6 @@
 import { createBrowserRouter } from "react-router";
 
-import { Layout, ErrorPage, HomePage, RecipeDetailsPage } from "@/pages";
+import { Layout, ErrorPage, HomePage, MealDetailsPage } from "@/pages";
 
 const router = createBrowserRouter([
   {
@@ -9,7 +9,7 @@ const router = createBrowserRouter([
     ErrorBoundary: ErrorPage,
     children: [
       { index: true, Component: HomePage },
-      { path: "recipes/:id", Component: RecipeDetailsPage },
+      { path: "meals/:id", Component: MealDetailsPage },
     ],
   },
 ]);
