@@ -1,12 +1,11 @@
 import { createBrowserRouter } from "react-router";
 
-import Navbar from "@/components/Navbar";
-import { ErrorPage, HomePage, RecipeDetailsPage } from "@/pages";
+import { Layout, ErrorPage, HomePage, RecipeDetailsPage } from "@/pages";
 
 const router = createBrowserRouter([
   {
     path: "/",
-    Component: Navbar,
+    Component: Layout,
     ErrorBoundary: ErrorPage,
     children: [
       { index: true, Component: HomePage },
